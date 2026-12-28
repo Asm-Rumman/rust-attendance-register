@@ -1,0 +1,15 @@
+[package]
+name = "attendance-register"
+version = "0.1.0"
+edition = "2021"
+description = "Command-line attendance register for trainings and workshops, with plain CSV storage"
+
+[lib]
+name = "attendance_register"
+path = "src/lib.rs"
+
+[[bin]]
+name = "attendance"
+path = "src/main.rs"
+
+[dependencies]
